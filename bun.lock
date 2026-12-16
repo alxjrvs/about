@@ -1,0 +1,15 @@
+{
+  "lockfileVersion": 2,
+  "configVersion": 1,
+  "workspaces": {
+    "": {
+      "name": "jrvs-works-about",
+      "devDependencies": {
+        "jrvs-works-ci": "github:jrvs-works/ci#v1",
+      },
+    },
+  },
+  "packages": {
+    "jrvs-works-ci": ["jrvs-works-ci@github:jrvs-works/ci#65d0853", { "bin": { "review-stamp": "bin/review-stamp.mjs", "audit-new": "bin/audit-new.mjs" } }, "jrvs-works-ci-65d0853", "sha512-aSchiw1GTOrHhBSMrXTmlcEILZzjYgZ+HzCrSqfAVTaUNxOgXMFwEQvEZfvhl4MBXZM0BjY43BeqGzjuXnD6zQ=="],
+  }
+}
