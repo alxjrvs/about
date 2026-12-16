@@ -1,0 +1,11 @@
+{
+  "name": "jrvs-works-about",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check.mjs"
+  },
+  "devDependencies": {
+    "jrvs-works-ci": "github:jrvs-works/ci#v1"
+  }
+}
