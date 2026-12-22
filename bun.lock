@@ -5,11 +5,11 @@
     "": {
       "name": "jrvs-works-about",
       "devDependencies": {
-        "jrvs-works-ci": "github:jrvs-works/ci#v1",
+        "jrvs-works-ci": "github:alxjrvs/ci#v1",
       },
     },
   },
   "packages": {
-    "jrvs-works-ci": ["jrvs-works-ci@github:jrvs-works/ci#65d0853", { "bin": { "review-stamp": "bin/review-stamp.mjs", "audit-new": "bin/audit-new.mjs" } }, "jrvs-works-ci-65d0853", "sha512-aSchiw1GTOrHhBSMrXTmlcEILZzjYgZ+HzCrSqfAVTaUNxOgXMFwEQvEZfvhl4MBXZM0BjY43BeqGzjuXnD6zQ=="],
+    "jrvs-works-ci": ["jrvs-works-ci@github:alxjrvs/ci#4d02e5b", { "peerDependencies": { "@playwright/test": ">=1.52", "axe-core": ">=4.10" }, "optionalPeers": ["@playwright/test", "axe-core"], "bin": { "review-stamp": "bin/review-stamp.mjs", "audit-new": "bin/audit-new.mjs", "shot": "bin/shot.mjs", "gallery": "bin/gallery.mjs" } }, "alxjrvs-ci-4d02e5b", "sha512-1ZQNbviUgK5ReYx57PrDO+1avo15oN0VJmFZVP6c4wA7RsudjmkXO77BpCk+VMN37eMCE6sjfOO6C83yOmn+mw=="],
   }
 }
