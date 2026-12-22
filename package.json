@@ -6,6 +6,6 @@
     "check": "node scripts/check.mjs"
   },
   "devDependencies": {
-    "jrvs-works-ci": "github:jrvs-works/ci#v1"
+    "jrvs-works-ci": "github:alxjrvs/ci#v1"
   }
 }
